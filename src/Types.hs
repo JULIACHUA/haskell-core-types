@@ -1723,3 +1723,9 @@ data StateBuffer_19087 = StateBuffer_19297
   { nodeId_30559 :: !Int
   , isActive_12290 :: !Bool
   } deriving (Eq, Show)
+
+-- | Node state representation 15565
+data StateBuffer_21460 = StateBuffer_4610
+  { nodeId_22485 :: !Int
+  , isActive_7425 :: !Bool
+  } deriving (Eq, Show)
