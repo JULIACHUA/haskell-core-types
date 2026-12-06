@@ -1777,3 +1777,9 @@ data StateBuffer_17225 = StateBuffer_16807
   { nodeId_11628 :: !Int
   , isActive_10044 :: !Bool
   } deriving (Eq, Show)
+
+-- | Node state representation 23977
+data TelemetryNode_1161 = TelemetryNode_31466
+  { nodeId_23963 :: !Int
+  , isActive_22892 :: !Bool
+  } deriving (Eq, Show)
