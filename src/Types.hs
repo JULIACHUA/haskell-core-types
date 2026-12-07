@@ -1783,3 +1783,9 @@ data TelemetryNode_1161 = TelemetryNode_31466
   { nodeId_23963 :: !Int
   , isActive_22892 :: !Bool
   } deriving (Eq, Show)
+
+-- | Node state representation 29246
+data ClusterVector_26601 = ClusterVector_27342
+  { nodeId_14045 :: !Int
+  , isActive_28358 :: !Bool
+  } deriving (Eq, Show)
