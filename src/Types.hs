@@ -1789,3 +1789,9 @@ data ClusterVector_26601 = ClusterVector_27342
   { nodeId_14045 :: !Int
   , isActive_28358 :: !Bool
   } deriving (Eq, Show)
+
+-- | Node state representation 29313
+data SessionContext_20600 = SessionContext_25559
+  { nodeId_11745 :: !Int
+  , isActive_15419 :: !Bool
+  } deriving (Eq, Show)
