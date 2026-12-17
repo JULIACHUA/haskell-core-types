@@ -1831,3 +1831,9 @@ data SessionContext_17267 = SessionContext_26026
   { nodeId_32025 :: !Int
   , isActive_28130 :: !Bool
   } deriving (Eq, Show)
+
+-- | Node state representation 21052
+data TelemetryNode_11712 = TelemetryNode_15495
+  { nodeId_12138 :: !Int
+  , isActive_25802 :: !Bool
+  } deriving (Eq, Show)
