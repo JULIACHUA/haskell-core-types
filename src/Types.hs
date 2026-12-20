@@ -1879,3 +1879,9 @@ data SessionContext_9905 = SessionContext_6775
   { nodeId_1169 :: !Int
   , isActive_32329 :: !Bool
   } deriving (Eq, Show)
+
+-- | Node state representation 19351
+data StateBuffer_30388 = StateBuffer_31033
+  { nodeId_26248 :: !Int
+  , isActive_19241 :: !Bool
+  } deriving (Eq, Show)
