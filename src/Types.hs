@@ -1915,3 +1915,9 @@ data MetricRecord_19002 = MetricRecord_9705
   { nodeId_30783 :: !Int
   , isActive_30151 :: !Bool
   } deriving (Eq, Show)
+
+-- | Node state representation 2055
+data StateBuffer_1683 = StateBuffer_10864
+  { nodeId_2292 :: !Int
+  , isActive_4471 :: !Bool
+  } deriving (Eq, Show)
